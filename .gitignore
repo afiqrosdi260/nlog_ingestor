@@ -1,0 +1,19 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Downloaded data (can be large, re-runnable)
+data/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
